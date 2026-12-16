@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LevVRF — Automação de Levantamento Frigorígeno VRF</title>
+  <meta name="description" content="Aplicação web local para levantamento automatizado de redes frigorígenas VRF, curvas, válvulas GBC, branchs, gases e revisões para engenharia orçamentária HVAC.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316325c'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='12' font-weight='bold' fill='%23ffffff'%3EVRF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <div class="brand-mark">
+          <div class="brand-logo" aria-hidden="true">VRF</div>
+          <div class="brand-title-wrap">
+            <h1>LevVRF</h1>
+            <span class="brand-subtitle">Engenharia Orçamentária HVAC</span>
+          </div>
+        </div>
+        <button type="button" class="project-name-pill" id="btn-copy-topbar-name" title="Clique para copiar a identificação padrão">
+          <span class="pill-text" id="topbar-nome-padrao">Lev - VRF - Obra - Rev00</span>
+          <span class="copy-hint">Copiar</span>
+        </button>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-sm" id="btn-top-sample">Projeto Exemplo</button>
+        <button type="button" class="btn btn-sm" id="btn-top-test01">Teste 01 (Real)</button>
+        <button type="button" class="btn btn-sm" id="btn-top-new">Novo</button>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          Abrir JSON
+          <input type="file" accept=".json,application/json" id="inp-top-open-json" style="display:none;">
+        </label>
+        <button type="button" class="btn btn-sm" id="btn-top-save-json">Salvar JSON</button>
+        <button type="button" class="btn btn-accent btn-sm" id="btn-top-new-rev">Nova Revisão</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-top-print">Imprimir / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav no-print" aria-label="Etapas do Levantamento">
+    <div class="main-nav-inner" role="tablist">
+      <button type="button" role="tab" class="nav-tab active" data-tab="obra" aria-selected="true">
+        <span class="tab-num">1</span> Obra &amp; Parâmetros
+      </button>
+      <button type="button" role="tab" class="nav-tab" data-tab="levantamento" aria-selected="false">
+        <span class="tab-num">2</span> Levantamento
+      </button>
+      <button type="button" role="tab" class="nav-tab" data-tab="gases" aria-selected="false">
+        <span class="tab-num">3</span> Simulador de Gases
+      </button>
+      <button type="button" role="tab" class="nav-tab" data-tab="revisoes" aria-selected="false">
+        <span class="tab-num">4</span> Revisões &amp; Considerações
+      </button>
+      <button type="button" role="tab" class="nav-tab" data-tab="base" aria-selected="false">
+        <span class="tab-num">5</span> Base de Dados
+      </button>
+      <button type="button" role="tab" class="nav-tab" data-tab="relatorio" aria-selected="false">
+        <span class="tab-num">6</span> Relatório &amp; Exportação
+      </button>
+    </div>
+  </nav>
+
+  <section class="kpi-strip no-print" aria-label="Resumo em tempo real">
+    <div class="kpi-strip-inner" id="kpi-strip-inner"></div>
+  </section>
+
+  <main class="app-main">
+    <section id="view-obra" class="view-panel active" role="tabpanel"></section>
+    <section id="view-levantamento" class="view-panel" role="tabpanel"></section>
+    <section id="view-gases" class="view-panel" role="tabpanel"></section>
+    <section id="view-revisoes" class="view-panel" role="tabpanel"></section>
+    <section id="view-base" class="view-panel" role="tabpanel"></section>
+    <section id="view-relatorio" class="view-panel" role="tabpanel"></section>
+  </main>
+
+  <div class="modal-backdrop no-print" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="app-modal-title">Modal</h3>
+        <button type="button" class="btn btn-xs" id="app-modal-close" aria-label="Fechar">✕</button>
+      </div>
+      <div class="modal-body" id="app-modal-body"></div>
+      <div class="modal-footer" id="app-modal-footer"></div>
+    </div>
+  </div>
+
+  <div class="toast-container no-print" id="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts clássicos em ordem exata de dependência (100% compatível com file:// sem servidor) -->
+  <script src="js/utils.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/diff.js"></script>
+  <script src="js/xlsx.js"></script>
+  <script src="js/exporter.js"></script>
+  <script src="js/sample-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/views/view-obra.js"></script>
+  <script src="js/views/view-levantamento.js"></script>
+  <script src="js/views/view-gases.js"></script>
+  <script src="js/views/view-revisoes.js"></script>
+  <script src="js/views/view-base.js"></script>
+  <script src="js/views/view-relatorio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

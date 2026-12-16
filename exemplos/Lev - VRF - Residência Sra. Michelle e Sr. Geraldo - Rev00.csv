@@ -1,0 +1,57 @@
+﻿Grupo;Codigo_Insumo;Descricao;Especificacao_Bitola;Unidade;Qtd_Medida;Qtd_Final;Observacao
+Tubulação Flexível;TUB-FX-014;Tubo de cobre flexível (Branch → Evaporadora);"1/4""";m;27,60;30,00;"Folga +5%, teto múltiplo 5 m; sem curvas"
+Tubulação Flexível;TUB-FX-038;Tubo de cobre flexível (Branch → Evaporadora);"3/8""";m;19,50;25,00;"Folga +5%, teto múltiplo 5 m; sem curvas"
+Tubulação Flexível;TUB-FX-012;Tubo de cobre flexível (Branch → Evaporadora);"1/2""";m;42,40;45,00;"Folga +5%, teto múltiplo 5 m; sem curvas"
+Tubulação Flexível;TUB-FX-058;Tubo de cobre flexível (Branch → Evaporadora);"5/8""";m;19,50;25,00;"Folga +5%, teto múltiplo 5 m; sem curvas"
+Tubulação Flexível;TUB-FX-078;Tubo de cobre flexível (Branch → Evaporadora);"7/8""";m;14,80;20,00;"Folga +5%, teto múltiplo 5 m; sem curvas"
+Tubulação Rígida;TUB-RG-012;Tubo de cobre rígido (Branch → Branch / Principal);"1/2""";m;14,30;20,00;Folga +5%, teto múltiplo 5 m
+Tubulação Rígida;TUB-RG-058;Tubo de cobre rígido (Branch → Branch / Principal);"5/8""";m;20,40;25,00;Folga +5%, teto múltiplo 5 m
+Tubulação Rígida;TUB-RG-034;Tubo de cobre rígido (Branch → Branch / Principal);"3/4""";m;36,50;40,00;Folga +5%, teto múltiplo 5 m
+Tubulação Rígida;TUB-RG-078;Tubo de cobre rígido (Branch → Branch / Principal);"7/8""";m;6,50;10,00;Folga +5%, teto múltiplo 5 m
+Conexões / Luvas;LUV-CU-078;"Luva de cobre p/ tubulação rígida (> 3/4"")";"7/8""";un;2,00;2,00;1 luva a cada 5 m sobre 10,00 m
+Tubulação Rígida;TUB-RG-100;Tubo de cobre rígido (Branch → Branch / Principal);"1""";m;1,00;5,00;Folga +5%, teto múltiplo 5 m
+Conexões / Luvas;LUV-CU-100;"Luva de cobre p/ tubulação rígida (> 3/4"")";"1""";un;1,00;1,00;1 luva a cada 5 m sobre 5,00 m
+Tubulação Rígida;TUB-RG-114;Tubo de cobre rígido (Branch → Branch / Principal);"1.1/4""";m;21,30;25,00;Folga +5%, teto múltiplo 5 m
+Conexões / Luvas;LUV-CU-114;"Luva de cobre p/ tubulação rígida (> 3/4"")";"1.1/4""";un;5,00;5,00;1 luva a cada 5 m sobre 25,00 m
+Tubulação Rígida;TUB-RG-112;Tubo de cobre rígido (Branch → Branch / Principal);"1.1/2""";m;28,80;35,00;Folga +5%, teto múltiplo 5 m
+Conexões / Luvas;LUV-CU-112;"Luva de cobre p/ tubulação rígida (> 3/4"")";"1.1/2""";un;7,00;7,00;1 luva a cada 5 m sobre 35,00 m
+Curvas (Rede Rígida);CRV-90-012;Curva de cobre 90°;"1/2""";un;1,00;2,00;B→B: 1 × 2 = 2 | Manuais: 0
+Curvas (Rede Rígida);CRV-90-058;Curva de cobre 90°;"5/8""";un;5,00;10,00;B→B: 5 × 2 = 10 | Manuais: 0
+Curvas (Rede Rígida);CRV-90-034;Curva de cobre 90°;"3/4""";un;8,00;12,00;B→B: 4 × 2 = 8 | Manuais: 4
+Curvas (Rede Rígida);CRV-90-078;Curva de cobre 90°;"7/8""";un;1,00;2,00;B→B: 1 × 2 = 2 | Manuais: 0
+Curvas (Rede Rígida);CRV-90-114;Curva de cobre 90°;"1.1/4""";un;5,00;10,00;B→B: 5 × 2 = 10 | Manuais: 0
+Curvas (Rede Rígida);CRV-90-112;Curva de cobre 90°;"1.1/2""";un;8,00;12,00;B→B: 4 × 2 = 8 | Manuais: 4
+Isolamento Térmico;ISO-C1-13-014;Isolamento térmico elastomérico C1 - 13MM;"1/4""";m;27,60;30,00;Equiv. aprox. 15 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-038;Isolamento térmico elastomérico C1 - 13MM;"3/8""";m;19,50;25,00;Equiv. aprox. 13 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-012;Isolamento térmico elastomérico C1 - 13MM;"1/2""";m;49,60;55,00;Equiv. aprox. 28 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-058;Isolamento térmico elastomérico C1 - 13MM;"5/8""";m;34,30;40,00;Equiv. aprox. 20 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-034;Isolamento térmico elastomérico C1 - 13MM;"3/4""";m;13,70;15,00;Equiv. aprox. 8 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-078;Isolamento térmico elastomérico C1 - 13MM;"7/8""";m;14,20;15,00;Equiv. aprox. 8 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-100;Isolamento térmico elastomérico C1 - 13MM;"1""";m;1,00;5,00;Equiv. aprox. 3 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-114;Isolamento térmico elastomérico C1 - 13MM;"1.1/4""";m;14,80;20,00;Equiv. aprox. 10 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-13-112;Isolamento térmico elastomérico C1 - 13MM;"1.1/2""";m;6,90;10,00;Equiv. aprox. 5 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-012;Isolamento térmico elastomérico C1 - 19MM;"1/2""";m;7,10;10,00;Equiv. aprox. 5 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-058;Isolamento térmico elastomérico C1 - 19MM;"5/8""";m;5,60;10,00;Equiv. aprox. 5 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-034;Isolamento térmico elastomérico C1 - 19MM;"3/4""";m;22,80;25,00;Equiv. aprox. 13 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-078;Isolamento térmico elastomérico C1 - 19MM;"7/8""";m;7,10;10,00;Equiv. aprox. 5 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-114;Isolamento térmico elastomérico C1 - 19MM;"1.1/4""";m;6,50;10,00;Equiv. aprox. 5 tubo(s) de 2 m
+Isolamento Térmico;ISO-C1-19-112;Isolamento térmico elastomérico C1 - 19MM;"1.1/2""";m;21,90;25,00;Equiv. aprox. 13 tubo(s) de 2 m
+Válvulas GBC;VLV-GBC-014;Válvula esférica frigorígena GBC;"1/4""";un;7,00;7,00;Líquido: 7 un | Sucção: 0 un
+Válvulas GBC;VLV-GBC-038;Válvula esférica frigorígena GBC;"3/8""";un;3,00;3,00;Líquido: 3 un | Sucção: 0 un
+Válvulas GBC;VLV-GBC-012;Válvula esférica frigorígena GBC;"1/2""";un;10,00;10,00;Líquido: 3 un | Sucção: 7 un
+Válvulas GBC;VLV-GBC-058;Válvula esférica frigorígena GBC;"5/8""";un;3,00;3,00;Líquido: 0 un | Sucção: 3 un
+Válvulas GBC;VLV-GBC-078;Válvula esférica frigorígena GBC;"7/8""";un;3,00;3,00;Líquido: 0 un | Sucção: 3 un
+Branchs / Derivadores;FQZHN-02D;Midea Y-Branch 16,6 a 33,0 kW;Y-Branch;un;6,00;6,00;
+Branchs / Derivadores;FQZHN-03D;Midea Y-Branch 33,0 a 66,0 kW;Y-Branch;un;2,00;2,00;
+Branchs / Derivadores;FQZHN-04D;Midea Y-Branch 66,0 a 135,0 kW;Y-Branch;un;4,00;4,00;
+Equipamentos (Evaporadoras);MI2-250T1DHN1;UE-03 / UE-04 — Duto Alta Pressão 85.300 BTU/h (25 kW);"1/2"" × 7/8""";un;3,00;3,00;85.300 BTU/h
+Equipamentos (Evaporadoras);MI2-36Q1DHN1;UE-01, UE-10, UE-13 — Cassete 12.300 BTU/h;"1/4"" × 1/2""";un;5,00;5,00;12.300 BTU/h
+Equipamentos (Evaporadoras);MI2-22GDHN1;UE-11 — Hi-Wall 7.500 BTU/h (42VH022H115000106);"1/4"" × 1/2""";un;1,00;1,00;7.500 BTU/h
+Equipamentos (Evaporadoras);MI2-45Q1DHN1;UE-12 — Cassete 15.400 BTU/h;"1/4"" × 1/2""";un;1,00;1,00;15.400 BTU/h
+Equipamentos (Evaporadoras);MI2-71Q1DHN1;UE-02, UE-14 — Cassete 24.200 BTU/h;"3/8"" × 5/8""";un;3,00;3,00;24.200 BTU/h
+Equipamentos (Condensadoras);MV8-1010WV2GN1M;UC-VRF-01 — Midea VRF V8 36 HP (101 kW);36 HP;un;1,00;1,00;Pré-carga fábrica: 11,0 kg/un
+Insumos de Montagem;INS-FOSCOP;Solda Foscopper (fechamento evap/cond + extras);-;un;16,00;16,00;Evap: 13 | Cond: 3 | Extras: 0
+Insumos de Montagem;INS-NEOPRENE;Calço de neoprene p/ condensadora;-;un;4,00;4,00;4 un/condensadora
+Gases;GAS-R410A;Gás Refrigerante R-410A;Cenário +10% (Eventualidades);kg;16,05;17,66;Cenário +10% (Eventualidades)
+Gases;GAS-R141B;Gás de Limpeza R141B (50% do R-410A);Cenário +10% (Eventualidades);kg;8,03;8,83;Cenário +10% (Eventualidades)
+Gases;GAS-N2;Gás Nitrogênio Seco (100% do R-410A);Cenário +10% (Eventualidades);kg;16,05;17,66;Cenário +10% (Eventualidades)
